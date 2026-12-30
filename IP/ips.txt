@@ -1,7 +1,7 @@
 # TweetFeed blocklist - plain IP list
 # Window: 30 days
-# Entries: 1206
-# Updated: 2026-12-30T02:45:16Z
+# Entries: 1208
+# Updated: 2026-12-30T08:45:18Z
 # Regenerated every 15 min - poll at most every 15 min
 # Send If-None-Match (ETag) or If-Modified-Since to receive 304 Not Modified
 # License: CC0
@@ -353,6 +353,7 @@
 156.240.52.133
 156.240.9.93
 156.246.94.183
+156.247.62.99
 156.249.226.40
 156.249.226.41
 156.249.226.42
@@ -513,6 +514,7 @@
 185.244.182.222
 185.245.107.152
 185.246.217.48
+185.247.208.99
 185.252.232.33
 185.27.134.122
 185.53.179.149
